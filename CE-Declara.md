@@ -14,8 +14,10 @@ Also the data inside the file is saved in the browser so that it can be used ind
 The browser data can be synchronized by pushing a button.
 
 > This means, CE-Declara is using the base-data inside the browser.
-Only if necessary, the user can synchronize the file.
+>
+> Only if necessary, the user can synchronize the file.
 
 ### Versions
 
-To handle this behaviour the json file and all the data entities must have a version. 
+To handle this behavior the json file and all the data entities must have a version.
+So the PWA can compare the stored data with the actual base file.
